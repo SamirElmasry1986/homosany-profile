@@ -7608,10 +7608,7 @@
   function App() {
     const host = (0, import_react.useRef)(null);
     (0, import_react.useEffect)(() => {
-      const font = document.createElement("link");
-      font.rel = "stylesheet";
-      font.href = "https://fonts.googleapis.com/css2?family=Cairo:wght@200..900&display=swap";
-      document.head.appendChild(font);
+      // Cairo is embedded in main.css; no external font request.
       const w = window;
       w.__IMG = IMG;
       w.__DOCS = DOC_PDF;
